@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fintrack-wp/static/css/main.55bc9fbf.css",
+    "main.js": "/fintrack-wp/static/js/main.e0895926.js",
+    "static/js/453.ababb8c1.chunk.js": "/fintrack-wp/static/js/453.ababb8c1.chunk.js",
+    "index.html": "/fintrack-wp/index.html",
+    "main.55bc9fbf.css.map": "/fintrack-wp/static/css/main.55bc9fbf.css.map",
+    "main.e0895926.js.map": "/fintrack-wp/static/js/main.e0895926.js.map",
+    "453.ababb8c1.chunk.js.map": "/fintrack-wp/static/js/453.ababb8c1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.55bc9fbf.css",
+    "static/js/main.e0895926.js"
+  ]
+}
